@@ -1,0 +1,232 @@
+/* Header */
+
+.site-header {
+    background-color: #173d32;
+    padding: 20px 5%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+    color: #D6A64B;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    display: block;
+    color: white;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+/* Navigation */
+
+.navigation {
+    display: flex;
+    gap: 25px;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.navigation a:hover {
+    color: #D6A64B;
+}
+
+/* Bouton */
+
+.btn {
+    background-color: #D6A64B;
+    color: #173D32;
+    padding: 12px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+
+/* SECTION ACCUEIL */
+
+.hero {
+    background-color: #F8F4EA;
+    min-height: 70vh;
+    padding: 60px 5%;
+
+    display: flex;
+    align-items: center;
+}
+
+/* CONTENU DE L'ACCUEIL */
+
+.hero-content .sous-titre {
+    max-width: 650px;
+    color: #D6A64B;
+}
+
+.sous-titre {
+    color: #D6A64B;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    color: #173D32;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    color: #444;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+
+/* ALIGNEMENT DE LA SECTION ACCUEIL */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+/* CONTENU TEXTE */
+
+.hero-content {
+    flex: 1;
+}
+
+/* IMAGE DU BURGER */
+
+.hero-image {
+    flex: 1;
+    text-align: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 450px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+
+
+/* RESPONSIVE DESIGN - TELEPHONES */
+
+@media screen and (max-width: 768px) {
+
+    /* HEADER */
+    .site-header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    /* NAVIGATION */
+    .navigation {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* SECTION ACCUEIL */
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 6%;
+    }
+
+    /* TITRE */
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    /* IMAGE */
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image img {
+        width: 100%;
+        height: 300px;
+    }
+
+}
+
+
+/* SECTION A PROPOS */
+
+.apropos {
+    background-color: #FFFFFF;
+    padding: 80px 8%;
+    text-align: center;
+}
+
+/* CONTENU */
+
+.apropos-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+/* TITRE */
+
+.apropos h2 {
+    color: #173D32;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+/* PARAGRAPHE */
+
+.apropos-content p {
+    color: #444444;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* table */
+
+h2 {color: #173d32;
+   text-align: center;
+}
+
+table {
+    width: 100%;
+   
+    border-collapse: collapse;
+}
+
+table th,
+table td {
+    border: 1px solid #ddd;
+    padding: 20px;
+    text-align: left;
+}
+
+table th {
+    background-color: #173D32;
+    font-weight: bold;
+    color: #f8f8f7;
+ 
+}
+tr:nth-child(even) {
+    background-color: #f8ecb6;
+    }
+    tr:hover {
+        background-color: #D6A64B;
+    }
+    th:hover {
+        background-color: #D6A64B;
+    }
